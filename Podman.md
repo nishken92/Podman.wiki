@@ -1,6 +1,6 @@
 # Podman Notes
 
-_These notes are written in my own words for my own understanding. Multiple sources are involved like websites, LLMs etc_
+<small>_These notes are written in my own words for my own understanding. Multiple sources are involved like websites, LLMs etc_</small>
 
 _22 Nov 2025<br>_
 _Saturday_
